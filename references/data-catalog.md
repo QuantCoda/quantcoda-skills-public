@@ -53,4 +53,4 @@ MCP 工具名与 Python SDK 方法名一致。每个方法的完整参数和返�
 | `industries` | 申万行业分类 | 基础信息 | FREE | [查看](endpoints/industries.md) |
 | `trade_calendar` | 交易日历（默认上交所） | 基础信息 | FREE | [查看](endpoints/trade-calendar.md) |
 | `realtime` | 实时行情快照（最多 200 只） | 实时与快讯 | PRO | [查看](endpoints/realtime.md) |
-| `news_flash` | 财经快讯（财联社/金十/新浪） | 实时与快讯 | PRO | [查看](endpoints/news-flash.md) |
+| `news_flash` | 财经快讯（七个信源） | 实时与快讯 | PRO | [查看](endpoints/news-flash.md) |
